@@ -135,6 +135,17 @@
 .news-site .card { border-radius: 4px; box-shadow: none; }
 .news-site .btn, .news-site .input { border-radius: 4px; }
 .news-site .image-placeholder-label { font-size: 10px; }
+.whatsapp-banner {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 30;
+  width: min(300px, calc(100vw - 32px));
+  filter: drop-shadow(0 6px 12px #02061740);
+}
+@media (min-width: 768px) {
+  .whatsapp-banner { right: 24px; bottom: 24px; width: 440px; }
+}
 @media (max-width: 639px) { .news-article-body { font-size: 17px; line-height: 1.85; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }

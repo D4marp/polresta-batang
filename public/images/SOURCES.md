@@ -1,6 +1,6 @@
 # Sumber gambar
 
-`image1.png`, `image2.png`, `image3.png`: tiga bagian banner identitas Instagram @polrestabatang, disediakan oleh pemilik proyek. Sumber akun: https://www.instagram.com/polrestabatang/. Urutan kiri ke kanan: 1, 2, 3. Ketiganya ditampilkan tanpa pemotongan dan tanpa jarak; materi asli tidak diubah atau direkonstruksi.
+`banner-polresta-batang.jpeg`: banner identitas utama beranda (2560×1137), disediakan oleh pemilik proyek. Ditampilkan utuh tanpa pemotongan; materi asli tidak diubah.
 
 `apel-polisi-batang.jpg`: patroli gabungan polisi dan personel pengamanan di Batang. Sumber: https://berita.batangkab.go.id/detail/12113/kampanye-terakhir-personel-gabungan-patroli-skala-besar
 
