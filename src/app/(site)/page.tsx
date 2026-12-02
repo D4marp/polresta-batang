@@ -1,5 +1,5 @@
 import Image from "next/image";
-import sambutanKapolresta from "../../../public/images/kotak.jpeg";
+import sambutanKapolresta from "../../../public/images/image.png";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Camera, Clock3, FileText, Phone } from "lucide-react";
