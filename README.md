@@ -65,6 +65,8 @@ Jika integrasi Vercel memasang proyek Supabase berbeda, atur SUPABASE_STORAGE_UR
 
 ## Portal berita
 
+Layout publik menunggu request dengan `connection()` sebelum mengambil pengaturan dan navigasi. Build tidak memerlukan database aktif; cache data publik tetap berlaku. Database Supabase harus aktif dan connection string valid saat website dibuka. Error koneksi tidak diganti dengan data contoh. Tidak ada migrasi database pada perubahan ini; rollback melalui revert commit dan deployment ulang. Profil pimpinan menggunakan nama dan foto Ary Sudrajat yang disetujui pemilik proyek pada Desember 2026.
+
 Beranda menampilkan berita berstatus terbit yang paling baru sebagai headline, diikuti sorotan, daftar berita, papan pengumuman, dan arsip foto. Rubrik Kapolresta tersedia pada editor dan navigasi portal; artikel di rubrik tersebut juga masuk ke kolom Kabar Kapolresta. Judul yang menyebut Kapolres/Kapolresta ikut ditampilkan pada kolom tersebut.
 
 Foto utama berasal dari berita. Jika foto belum diunggah, portal menampilkan dokumentasi umum berlabel Ilustrasi, termasuk keterangan pembeda pada halaman artikel. Data profil pimpinan diatur melalui Pengaturan dan ditampilkan pada Profil serta kolom pimpinan.

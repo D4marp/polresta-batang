@@ -15,3 +15,4 @@ Halaman sumber: https://berita.batangkab.go.id/detail/15529/hut-bhayangkara-ke-8
 Gambar ini digunakan sebagai dokumentasi umum pada beranda, bukan foto pimpinan atau bukti kegiatan dalam berita lain. Pastikan persetujuan penggunaan ulang dari pemilik foto sebelum publikasi; sumber publik tidak otomatis memberikan lisensi penggunaan ulang. Foto dapat diganti melalui dashboard Pengaturan.
 
 - `image.png`: foto Kapolresta Batang dan materi sambutan; ditampilkan utuh di Kabar Kapolresta.
+- `kapolresta-ary-sudrajat.jpeg`: foto profil Kombes Pol Ary Sudrajat, S.H., S.I.K., M.H., diberikan pemilik proyek dari `OCH00200.JPG (1).jpeg`; ditampilkan utuh pada halaman Profil.

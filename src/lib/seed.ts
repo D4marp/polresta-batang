@@ -13,7 +13,8 @@ export const seedSettings: Settings = {
   heroTitle: "Melayani, Melindungi, dan Mengayomi Masyarakat Batang",
   heroSubtitle:
     "Informasi resmi, layanan publik, dan berita kegiatan Polresta Batang — Polri yang PRESISI: Prediktif, Responsibilitas, dan Transparansi Berkeadilan.",
-  leaderName: "Kapolresta Batang",
+  leaderName: "Kombes Pol Ary Sudrajat, S.H., S.I.K., M.H.",
+  leaderPhoto: "/images/kapolresta-ary-sudrajat.jpeg",
   leaderTitle: "Kepala Kepolisian Resor Kota Batang",
   leaderMessage:
     "Selamat datang di website resmi Polresta Batang. Kami berkomitmen menghadirkan pelayanan kepolisian yang cepat, transparan, dan humanis bagi seluruh masyarakat Kabupaten Batang. Melalui kanal ini, kami berharap informasi dan layanan Polri dapat diakses dengan mudah oleh masyarakat.",
